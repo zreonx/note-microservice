@@ -1,0 +1,33 @@
+meta {
+  name: Update Profile
+  type: http
+  seq: 4
+}
+
+put {
+  url: http://localhost:3002/auth/profile
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJlMTQxMDdhMi0wZDZmLTQyY2ItODE5My1iYWQ3ZGNmNThkYjUiLCJlbWFpbCI6InpyZW9uQGRldi5jb20iLCJpYXQiOjE3NjUxOTQ2NjgsImV4cCI6MTc2NTE5NTU2OH0.QSPK0q7pmiR7h_SYNAmGuIfZUbj7rhnpsiG9LOOLEMo
+}
+
+body:json {
+  {
+    "firstName": "Zreon",
+    "lastName": "Dev",
+    "bio": "Zreon development progress",
+    "preferences": {
+      "theme": "dark",
+      "notification": true,
+      "language": "en"
+    }
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

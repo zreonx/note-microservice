@@ -1,0 +1,22 @@
+meta {
+  name: User
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{BASE_URL}}/auth/register
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "email": "zreon2@dev.com",
+    "password": "Zorenl123!"
+  }
+}
+
+docs {
+  This request retrieves a list of users from the JSONPlaceholder API.
+}

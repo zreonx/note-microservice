@@ -1,0 +1,20 @@
+meta {
+  name: Get User Profile
+  type: http
+  seq: 3
+}
+
+get {
+  url: http://localhost:3002/auth/profile
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJlMTQxMDdhMi0wZDZmLTQyY2ItODE5My1iYWQ3ZGNmNThkYjUiLCJlbWFpbCI6InpyZW9uQGRldi5jb20iLCJpYXQiOjE3NjUxOTQ2NjgsImV4cCI6MTc2NTE5NTU2OH0.QSPK0q7pmiR7h_SYNAmGuIfZUbj7rhnpsiG9LOOLEMo
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

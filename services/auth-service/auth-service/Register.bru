@@ -1,0 +1,22 @@
+meta {
+  name: Register
+  type: http
+  seq: 5
+}
+
+post {
+  url: http://localhost:3001/auth/register
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "email": "zreon@dev.com",
+    "password": "123Dev123!"
+  }
+}
+
+docs {
+  This request retrieves a list of users from the JSONPlaceholder API.
+}

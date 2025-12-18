@@ -1,0 +1,27 @@
+meta {
+  name: Create
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{BASE_URL}}/notes
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJlMTQxMDdhMi0wZDZmLTQyY2ItODE5My1iYWQ3ZGNmNThkYjUiLCJlbWFpbCI6InpyZW9uQGRldi5jb20iLCJpYXQiOjE3NjU2MDkwNTAsImV4cCI6MTc2NTYwOTk1MH0.OHhIzk_M04xCAZsCQfGYKUVBTs4VCc6gYwgNhIG64HQ
+}
+
+body:json {
+  {
+    "title": "My First Note",
+    "content": "This is the content of my first note. It's very important info i want to remember later"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
